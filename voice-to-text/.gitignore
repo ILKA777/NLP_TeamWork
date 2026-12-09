@@ -1,0 +1,14 @@
+../../../.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Голосовые сообщения и результат распознавания
+*.ogg
+*.opus
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.txt
+!requirements.txt
