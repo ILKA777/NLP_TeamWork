@@ -32,13 +32,13 @@ python bot.py
 ```
 ## Проверка без белеграмм
 
-# ASR отдельно
+ASR отдельно
 python transcribe.py voice.ogg
 
-# классификатор отдельно
+Классификатор отдельно
 python tests/test_classify.py
 
-# логика хендлера (лок + to_thread)
+Логика хендлера (лок + to_thread)
 python tests/test_handler_logic.py
 
 ## Ограничения и известные проблемы
