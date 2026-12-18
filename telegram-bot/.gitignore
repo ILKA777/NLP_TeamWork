@@ -1,0 +1,21 @@
+.venv/
+venv/
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+logs/
+.env
+*.log
+
+# веса модели не коммитим (см. README, раздел «Веса модели»)
+models/
+*.joblib
+*.bin
+*.onnx
+
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
