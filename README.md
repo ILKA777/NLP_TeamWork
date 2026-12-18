@@ -196,4 +196,4 @@ pip install torch transformers scikit-learn pymorphy3
 ## Ссылки
 
 - Ноутбук: [NLP_2.ipynb](NLP_2.ipynb)
-- Коммит с результатами: _добавить_
+- Коллаб: https://colab.research.google.com/drive/1A6BgppMPe7vYAQLzSKEeLPZbpqvXl_w5?usp=sharing
