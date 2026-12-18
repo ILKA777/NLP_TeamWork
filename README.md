@@ -19,9 +19,10 @@ Telegram-бот принимает голосовое сообщение, лок
 
 | Участник | GitHub | Вклад |
 |---|---|---|
-| Ilya Morin | [ILKA777](https://github.com/ILKA777) | Подбор и описание датасетов, ручной аудит качества Lenta.Ru, документы ДЗ 2 |
-| Ivan Afanasiev | [Afanerlok](https://github.com/Afanerlok) | Telegram-бот, интеграция классификатора и ASR, тесты |
-| Nikita | [Nikita777-coder](https://github.com/Nikita777-coder) | Модуль распознавания речи `voice-to-text/` |
+| Илья Морин | [ILKA777](https://github.com/ILKA777) | Руководитель команды (лидер и продуктовый менеджер), обучение и оценка модели, слияние pull request’ов, презентация |
+| Юлия Морозова | — | Поиск датасетов, техническое описание датасета, аналитика датасета |
+| Никита Ягло | [Nikita777-coder](https://github.com/Nikita777-coder) | Модуль распознавания речи `voice-to-text/` |
+| Иван Афанасьев | [Afanerlok](https://github.com/Afanerlok) | Telegram-бот |
 
 Анализ данных, предобработка и обучение классификатора выполнены в ноутбуке `NLP_2.ipynb`.
 
